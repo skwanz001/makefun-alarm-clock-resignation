@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: "Your Alarm Clock's Resignation Letter, In One Line" (u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2) — one line, max 199 characters, the resignation letter of an alarm clock that has finally had enough of its owner. Built with the brainstorming skill for the angle, then main.py (stdlib only) writing the line to /output/entry.txt.
